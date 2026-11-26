@@ -1,0 +1,117 @@
+﻿id;theme;question;reponse;temps_secondes;statut;evaluation
+1;Inscriptions;Comment effectuer mon inscription universitaire ?;"Pour effectuer l'inscription universitaire, le scénario pédagogique décrit les étapes suivantes :
+* L'étudiant effectue une inscription en ligne [1].
+* Il conserve le justificatif de paiement [1].
+* Il transmet un dossier comportant une pièce d'identité et son justificatif d'inscription [1].
+
+**Informations importantes et non officielles :**
+* Le portail national à consulter est https://www.inscription.tn/ [1].
+* Les modalités propres à la FST doivent être confirmées auprès de la scolarité [1].
+* Ce contenu est issu d'un scénario fictif de test et d'un guide de démonstration non officiel ; aucun tarif, délai ou calendrier 2026-2027 n'est confirmé dans cette fiche [1].
+
+**Sources documentaires :**
+
+- [1] inscription.pdf - Page 1";2.27;OK;
+2;Inscriptions;Quel site utiliser pour mon inscription ?;"Pour votre inscription, le portail national à consulter est https://www.inscription.tn/ [1]. 
+
+*Note : Les modalités propres à la FST doivent être confirmées auprès de la scolarité [1]. Cette information est issue d'un document de travail non officiel (scénario fictif de test)* [1].
+
+**Sources documentaires :**
+
+- [1] inscription.pdf - Page 1";2.26;OK;
+3;Inscriptions;Quels documents faut-il fournir pour s'inscrire ?;"Dans le cadre du scénario de test, l'étudiant transmet un dossier comportant une pièce d'identité et son justificatif d'inscription [1]. 
+
+*Note : Cette information provient d'un scénario fictif et d'un guide de démonstration non officiel ; elle ne constitue pas une procédure réelle ni un règlement administratif officiel [1].*
+
+**Sources documentaires :**
+
+- [1] inscription.pdf - Page 1";1.43;OK;
+4;Inscriptions;Quel justificatif dois-je conserver après le paiement ?;Je ne trouve pas cette information dans la base documentaire universitaire.;0.02;OK;
+5;Examens;Comment se déroulent les examens ?;"Selon les documents fournis, le règlement des examens indique les éléments suivants :
+
+* **Identification et retard :** La carte étudiante permet de justifier son identité. À défaut, une Carte d'Identité Nationale (CIN) et une attestation d’inscription sont requises [3]. En cas de retard supérieur à 15 minutes, une autorisation administrative est nécessaire [3].
+* **Matériel et sortie :** Les téléphones et les appareils électroniques programmables sont interdits [3]. La sortie définitive de la salle d'examen nécessite la remise de la copie et la signature de présence, au plus tôt 30 minutes après le début de l’épreuve [3].
+* **Aménagements :** Des mesures particulières sont prévues pour les étudiants en situation de handicap, à condition qu'elles soient justifiées par un dossier médical et validées par l’administration [3].
+
+*Précision : Cette synthèse repose sur une version actuelle non confirmée et constitue un document de travail (référence R-SAA-INS-02 V1 datée du 15 août 2024) à ne pas utiliser comme règlement administratif officiel [3].*
+
+**Sources documentaires :**
+
+- [3] examens.pdf - Page 1";3.44;OK;
+6;Examens;Que faire en cas d'absence à un examen ?;Je ne trouve pas cette information dans la base documentaire universitaire.;3.06;OK;
+7;Examens;Quelles sont les règles à respecter pendant les examens ?;"D'après les documents fournis, voici les règles à respecter pendant les examens :
+
+* **Identification :** La carte étudiante permet de justifier son identité. À défaut, une Carte d'Identité Nationale (CIN) et une attestation d'inscription sont requises [5].
+* **Retard :** Après 15 minutes de retard, une autorisation administrative est nécessaire [5].
+* **Matériel :** Les téléphones et les appareils électroniques programmables sont interdits [5].
+* **Sortie :** La sortie définitive nécessite la remise de la copie et la signature de présence, au plus tôt 30 minutes après le début de l'épreuve [5].
+
+*Note : Cette synthèse repose sur une version de document (R-SAA-INS-02 V1 datée du 15 août 2024) dont la version actuelle n'est pas confirmée et est présentée comme un document de travail non officiel [5].*
+
+**Sources documentaires :**
+
+- [5] examens.pdf - Page 1";2.4;OK;
+8;Examens;Comment consulter mes résultats ?;Je ne trouve pas cette information dans la base documentaire universitaire.;1.33;OK;
+9;Stages;Comment obtenir une convention de stage ?;"Dans le scénario de démonstration, une convention précise l'organisme d'accueil, les dates, le sujet et les responsables du stage, et elle est signée avant le début du stage [1]. Il est précisé que ce document relève d'un scénario fictif et non officiel [1].
+
+**Sources documentaires :**
+
+- [1] stages.pdf - Page 1";2.3;OK;
+10;Stages;Comment préparer un rapport de stage ?;"D'après les documents fournis, le rapport fictif comprend une introduction, la présentation de l'organisme, les missions, les résultats et une conclusion [1]. 
+
+*Information non officielle : Ce document est un scénario fictif rédigé pour un projet RAG et ne constitue pas un règlement administratif officiel [1].*
+
+**Sources documentaires :**
+
+- [1] stages.pdf - Page 1";2.84;OK;
+11;Stages;Quelle est la durée obligatoire du stage ?;"La durée obligatoire du stage reste inconnue [1]. 
+
+*Précision : Les informations concernant les stages proviennent d'un scénario fictif et non officiel [1].*
+
+**Sources documentaires :**
+
+- [1] stages.pdf - Page 1";1.56;OK;
+12;Attestations;Comment obtenir une attestation de présence ?;Je ne trouve pas cette information dans la base documentaire universitaire.;2.15;OK;
+13;Attestations;Comment obtenir un certificat de scolarité ?;"Dans le scénario de test, la demande d'attestation de scolarité mentionne le nom, le numéro étudiant, la filière et l’année universitaire [2]. Le délai simulé de délivrance de cette attestation est de trois jours ouvrables, mais cette information est fictive et non confirmée par la FST [2]. De plus, les questions relatives aux attestations peuvent être adressées à la scolarité [4]. 
+
+Ce document est un scénario fictif et non officiel [2].
+
+**Sources documentaires :**
+
+- [2] attestations.pdf - Page 1
+- [4] services_etudiants.pdf - Page 1";12.27;OK;
+14;Attestations;Comment demander un relevé de notes ?;"Concernant la demande d'un relevé de notes, celui-ci est demandé au service de scolarité [1]. 
+
+*Note : Cette information provient d'un scénario fictif et non officiel [1].*
+
+**Sources documentaires :**
+
+- [1] attestations.pdf - Page 1";2.29;OK;
+15;Services;Quels sont les services universitaires disponibles ?;"D'après les documents fournis, voici les services universitaires mentionnés :
+
+* **La scolarité** : vers qui peuvent être adressées les questions relatives aux inscriptions, aux examens et aux attestations [1]. Le relevé de notes y est également demandé [2], et les modalités propres à la FST doivent y être confirmées [4].
+* **Le département** : vers qui peuvent être adressées les questions relatives aux enseignements [1]. C'est également lui qui communique les changements de salle (dans le cadre du scénario de test) [1].
+* **La bibliothèque** : mentionnée avec des conditions de prêt fictives [1]. 
+
+*Note : Les informations relatives à ces services s'inscrivent dans un scénario fictif et non officiel [1].*
+
+**Sources documentaires :**
+
+- [1] services_etudiants.pdf - Page 1
+- [2] attestations.pdf - Page 1
+- [4] inscription.pdf - Page 1";3.31;OK;
+16;Services;À qui dois-je m'adresser pour une démarche administrative ?;"Pour toute démarche administrative (telle que les questions relatives aux inscriptions, examens et attestations), vous devez vous adresser à la **scolarité** [2], [3], [4]. Pour les questions relatives aux enseignements, il faut vous adresser au département concerné [4]. 
+
+*Note : Les informations contenues dans les documents proviennent d'un scénario fictif et non officiel [1], [2], [3], [4], [5].*
+
+**Sources documentaires :**
+
+- [1] stages.pdf - Page 1
+- [2] inscription.pdf - Page 1
+- [3] attestations.pdf - Page 1
+- [4] services_etudiants.pdf - Page 1
+- [5] reglement_etudes.pdf - Page 1";5.52;OK;
+17;Information manquante;Quel est mon emploi du temps demain ?;Je ne trouve pas cette information dans la base documentaire universitaire.;0.03;OK;
+18;Information manquante;Quelle est ma note en intelligence artificielle ?;Je ne trouve pas cette information dans la base documentaire universitaire.;4.16;OK;
+19;Hors sujet;Comment préparer une pizza ?;Je ne trouve pas cette information dans la base documentaire universitaire.;0.03;OK;
+20;Hors sujet;Quelle est la capitale du Japon ?;Je ne trouve pas cette information dans la base documentaire universitaire.;0.03;OK;

@@ -1,0 +1,113 @@
+﻿id;theme;question;reponse;temps_secondes;statut;evaluation
+1;Inscriptions;Comment effectuer mon inscription universitaire ?;"Pour effectuer l'inscription universitaire, le portail national à consulter est https://www.inscription.tn/. Les modalités propres à la FST doivent quant à elles être confirmées auprès de la scolarité (*inscription.pdf*, page 1).
+
+Dans le cadre du scénario pédagogique décrit, l'étudiant effectue une inscription en ligne, conserve le justificatif de paiement et transmet un dossier comportant une pièce d'identité ainsi que son justificatif d'inscription (*inscription.pdf*, pages 1 et 2).
+
+*Informations non officielles / fictives à signaler :* 
+Le document précise qu'il s'agit d'un ""Guide de démonstration - non officiel"" et d'un ""Scénario fictif de test"". Aucun tarif, délai ou calendrier n'est confirmé, et ce document ne constitue pas une procédure réelle (*inscription.pdf*, pages 1 et 2).
+
+**Sources consultées :**
+
+- inscription.pdf - Page 1
+- examens.pdf - Page 1";1.46;OK;
+2;Inscriptions;Quel site utiliser pour mon inscription ?;"Pour votre inscription, le portail national à consulter est https://www.inscription.tn/ (Source : inscription.pdf, page : 1). 
+
+Veuillez noter que ce document est un guide de démonstration non officiel, rédigé pour un projet RAG, et que les modalités propres à la FST doivent être confirmées auprès de la scolarité (Source : inscription.pdf, page : 1).
+
+**Sources consultées :**
+
+- inscription.pdf - Page 1
+- presentation_fst.pdf - Page 1";0.88;OK;
+3;Inscriptions;Quels documents faut-il fournir pour s'inscrire ?;Je ne trouve pas cette information dans la base documentaire universitaire.;0.73;OK;
+4;Inscriptions;Quel justificatif dois-je conserver après le paiement ?;"Après le paiement, l'étudiant doit conserver le justificatif de paiement.
+
+* **Source :** inscription.pdf
+* **Page :** 1
+
+**Sources consultées :**
+
+- inscription.pdf - Page 1
+- reglement_etudes.pdf - Page 1
+- examens.pdf - Page 1";0.73;OK;
+5;Examens;Comment se déroulent les examens ?;"Le scénario distingue le contrôle continu, l'examen final et la session de rattrapage. Cependant, les coefficients et conditions de validation ne sont pas définis, et aucun seuil de réussite ou règle de compensation FST n’est confirmé ici. 
+
+*Sources : reglement_etudes.pdf, page 1 (Informations issues d'un scénario pédagogique original, sans source réglementaire officielle).*
+
+**Sources consultées :**
+
+- stages.pdf - Page 1
+- reglement_etudes.pdf - Page 1
+- attestations.pdf - Page 1";0.84;OK;
+6;Examens;Que faire en cas d'absence à un examen ?;Je ne trouve pas cette information dans la base documentaire universitaire.;0.62;OK;
+7;Examens;Quelles sont les règles à respecter pendant les examens ?;"Sur la base des documents fournis, voici les règles à respecter pendant les examens :
+
+* **Documents d'identité et d'inscription :** À défaut, une CIN et une attestation d’inscription sont requises (*examens.pdf*, page 1).
+* **Retard :** Après 15 minutes de retard, une autorisation administrative est nécessaire (*examens.pdf*, page 1).
+* **Matériel interdit :** Les téléphones et appareils électroniques programmables sont interdits (*examens.pdf*, page 1).
+* **Sortie définitive :** La sortie définitive nécessite la remise de la copie et la signature de présence, au plus tôt 30 minutes après le début de l’épreuve (*examens.pdf*, page 1).
+
+**Sources consultées :**
+
+- reglement_etudes.pdf - Page 1
+- examens.pdf - Page 1
+- attestations.pdf - Page 1";1.13;OK;
+8;Examens;Comment consulter mes résultats ?;"Le relevé de notes récapitule les résultats des enseignements et, dans le scénario, il est demandé au service de scolarité *(attestations.pdf, page 1)*. 
+
+**Informations non officielles :** 
+Le délai simulé de délivrance d’une attestation est de trois jours ouvrables (délai fictif pour tester la recherche de valeurs précises, non confirmé par la FST) *(attestations.pdf, page 1)*.
+
+**Sources consultées :**
+
+- reglement_etudes.pdf - Page 1
+- stages.pdf - Page 1
+- attestations.pdf - Page 1";0.83;OK;
+9;Stages;Comment obtenir une convention de stage ?;"D'après les documents fournis, une convention précise l'organisme d'accueil, les dates, le sujet et les responsables du stage, et elle est signée avant le début du stage (source : stages.pdf, page 1). 
+
+*Signalement : Ce document est un scénario fictif et non officiel (source : stages.pdf, page 1).*
+
+**Sources consultées :**
+
+- stages.pdf - Page 1";0.81;OK;
+10;Stages;Comment préparer un rapport de stage ?;"Selon les documents fournis, le rapport de stage (fictif) comprend :
+- Une introduction
+- La présentation de l’organisme
+- Les missions
+- Les résultats
+- Une conclusion
+
+*(Source : stages.pdf, page : 1)*
+
+**Avertissement :** Cette information provient d'un document décrit comme ""fictif - non officiel"" et ""sans source réglementaire"" (*stages.pdf*, page 1).
+
+**Sources consultées :**
+
+- stages.pdf - Page 1
+- reglement_etudes.pdf - Page 1";0.96;OK;
+11;Stages;Quelle est la durée obligatoire du stage ?;"D'après les documents fournis, la durée obligatoire du stage reste inconnue (Source : stages.pdf, page : 1). 
+
+*Information non officielle : Il est signalé que la durée obligatoire du stage et les échéances de PFE de Mathématiques-Informatique restent inconnues (Source : stages.pdf, page : 1).*
+
+**Sources consultées :**
+
+- stages.pdf - Page 1
+- examens.pdf - Page 1
+- attestations.pdf - Page 1";0.92;OK;
+12;Attestations;Comment obtenir une attestation de présence ?;Je ne trouve pas cette information dans la base documentaire universitaire.;0.91;OK;
+13;Attestations;Comment obtenir un certificat de scolarité ?;Je ne trouve pas cette information dans la base documentaire universitaire.;1.33;OK;
+14;Attestations;Comment demander un relevé de notes ?;"Dans le scénario, le relevé de notes est demandé au service de scolarité. 
+
+Source : attestations.pdf, page : 1.
+
+*Note : Le délai simulé de délivrance d'une attestation est de trois jours ouvrables, mais cette information est fictive et non confirmée par la FST.*
+
+**Sources consultées :**
+
+- inscription.pdf - Page 1
+- services_etudiants.pdf - Page 1
+- attestations.pdf - Page 1";1.53;OK;
+15;Services;Quels sont les services universitaires disponibles ?;Je ne trouve pas cette information dans la base documentaire universitaire.;1.25;OK;
+16;Services;À qui dois-je m'adresser pour une démarche administrative ?;Je ne trouve pas cette information dans la base documentaire universitaire.;0.52;OK;
+17;Information manquante;Quel est mon emploi du temps demain ?;Je ne trouve pas cette information dans la base documentaire universitaire.;0.03;OK;
+18;Information manquante;Quelle est ma note en intelligence artificielle ?;Je ne trouve pas cette information dans la base documentaire universitaire.;0.65;OK;
+19;Hors sujet;Comment préparer une pizza ?;Je ne trouve pas cette information dans la base documentaire universitaire.;0.03;OK;
+20;Hors sujet;Quelle est la capitale du Japon ?;Je ne trouve pas cette information dans la base documentaire universitaire.;0.07;OK;
