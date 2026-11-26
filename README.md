@@ -172,11 +172,10 @@ incluant les refus justifiés, est passé de 50 % à 85 %.
 
 UniAssist AI est un prototype pédagogique non officiel.
 
-## 👩‍💻 Réalisé par
-
-- Nom et prénom : Sayadi Leila
-- Nom et prénom : Balti Chahd
-- Nom et prénom : Akermi Amine
+## 👩‍💻 Réalisé par:
+ Sayadi Leila
+ Balti Chahd
+ Akermi Amine
 
 **Établissement :** Faculté des Sciences de Tunis
 
